@@ -11,11 +11,11 @@ I'm a passionate **tech enthusiast** and **creative coder** specializing in buil
 - 💻 **Tech Stack**: Expert in **Python**, **Kotlin**, **Java**, **Blender**, **Unity**, **Arduino**, and **mobile app development**.
 - 🤖 **AI Enthusiast**: Proficient in **Machine Learning** frameworks, constantly pushing boundaries to create smarter systems.
 - 🎮 **Game Dev Passionate**: Designing captivating experiences using **Unity** and advanced 3D modeling in **Blender**.
-- ⚽ **Football Fan**: Obsessed with **eFootball** – always ready for a match or a debate on Messi vs. Ronaldo! 😄
+- ⚽ **Football Fan**: likes **eFootball** – always ready for a match or a debate on Messi vs. Ronaldo! 😄
 - 🔫 **Gaming Pro**: Thriving in high-stakes action on **COD Mobile**.
 - 🔧 **Hardware Innovator**: Experimenting with **microcontrollers** like Arduino to develop real-world IoT solutions.
 
-I'm always eager to collaborate, learn, and tackle new challenges in tech and gaming.
+I'm always eager to collaborate, learn, and tackle new challenges in tech, gaming and other fields.
 
 ---
 
