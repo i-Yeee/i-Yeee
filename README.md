@@ -71,7 +71,7 @@ Here's a curated selection of my standout projects, showcasing my skills and cre
 ## 🎮 Fun Facts
 
 - I once nailed a perfect free kick in **eFootball** after 50 attempts – persistence pays off! 🎯
-- Favorite **COD Mobile** map: **Crash** – intense close-quarters combat every time. What's yours?
+- Favorite **COD Mobile** map: **CrossFire** – intense sniping zone. My favorite sniper riffle is *Locus*,  What's yours?
 - Built a mini Arduino robo car that "follows a black path"
 - Coffee fuels my late-night coding sessions ☕ – black, +sugar!
 
