@@ -1,148 +1,158 @@
-<!-- HEADER -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:123B32,100:39FF88&height=220&section=header&text=iYeee&fontSize=76&fontColor=ffffff&fontAlignY=38&desc=Engineering%20Ideas%20Into%20Reality&descAlignY=60&descSize=18" width="100%" />
-</div>
+&#x20;\<div align="center">
 
-<div align="center">
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:050505,45:123B32,100:39FF88&height=200&section=header&text=iYeee&fontSize=78&fontColor=ffffff&fontAlignY=40&desc=MECHATRONICS%20%7C%20ROBOTICS%20%7C%20SOFTWARE&descAlignY=65&descSize=15](https://capsule-render.vercel.app/api?type=waving\&color=0:050505,45:123B32,100:39FF88\&height=200\&section=header\&text=iYeee\&fontSize=78\&fontColor=ffffff\&fontAlignY=40\&desc=MECHATRONICS%20%7C%20ROBOTICS%20%7C%20SOFTWARE\&descAlignY=65\&descSize=15)" width="100%" />
 
-### MECHATRONICS ENGINEERING · EMBEDDED SYSTEMS · ROBOTICS
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=39FF88&center=true&vCenter=true&width=650&lines=Engineering+Ideas+Into+Reality.;Hardware+meets+Software.;Curious+Mind.+Creative+Builder.;Always+Learning.+Always+Building](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=16\&duration=3000\&pause=1000\&color=39FF88\&center=true\&vCenter=true\&width=650\&lines=Engineering+Ideas+Into+Reality.;Hardware+meets+Software.;Curious+Mind.+Creative+Builder.;Always+Learning.+Always+Building)." />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=900&color=39FF88&center=true&vCenter=true&width=650&lines=Building+at+the+intersection+of+hardware+%26+software;Exploring+robotics+and+intelligent+systems;Turning+curiosity+into+engineering+projects;Always+learning.+Always+building." alt="Typing introduction" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-i--Yeee-111111?style=for-the-badge&logo=github&logoColor=39FF88)](https://github.com/i-Yeee)
-[![Email](https://img.shields.io/badge/Email-Contact-111111?style=for-the-badge&logo=gmail&logoColor=39FF88)](mailto:josephkiokoseko@gmail.com)
+\
 
-</div>
+
+\</div>
 
 ---
 
-## `01` — About Me
+## `01 / PROFILE`
 
-I'm **Joseph Seko**, a third-year Mechatronics Engineering student at **Dedan Kimathi University of Technology**.
+I'm **Joseph Seko**, a third-year **Mechatronics Engineering student at Dedan Kimathi University of Technology**.
 
-I am fascinated by the intersection of electronics, mechanical systems and software. I enjoy understanding how things work, experimenting with technology and building solutions that connect the digital and physical worlds.
+I'm interested in the intersection of mechanical engineering, electronics and software. I enjoy experimenting with hardware, exploring robotics, developing software and using technology to turn ideas into practical systems.
 
-My interests span embedded systems, robotics, machine learning, software development and 3D design.
-
-I don't just want to write code. I want to understand the systems behind it and build things that work in the real world.
+**My interests:** Embedded Systems · Robotics · Machine Learning · 3D Design · Software Development · Engineering Prototyping
 
 ---
 
-## `02` — Technical Arsenal
+## `02 / TECHNICAL ARSENAL`
 
-<table>
-<tr>
-<td width="50%" valign="top">
+\<table> \<tr> \<td width="50%" valign="top">
 
-**PROGRAMMING**
+### 💻 Programming
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 
-**EMBEDDED SYSTEMS**
 
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
 
-</td>
-<td width="50%" valign="top">
 
-**ROBOTICS & ENGINEERING**
+\
 
-![ROS 2](https://img.shields.io/badge/ROS%202-22314E?style=flat-square&logo=ros&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
 
-Robot modelling · URDF · Kinematics fundamentals · Sensors · Actuators · Embedded control
+### 🔌 Embedded Systems
 
-**DATA & SOFTWARE**
 
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+\
 
-HTML · CSS · Machine learning fundamentals · Data analysis
 
-</td>
-</tr>
-</table>
+Sensors · Actuators · Microcontrollers · Basic Circuit Prototyping
 
----
+\</td>
+\<td width="50%" valign="top">
 
-## `03` — Selected Projects
+### 🤖 Robotics & 3D
 
-<div align="center">
+\
 
-<a href="https://github.com/i-Yeee/Ml">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=i-Yeee&repo=Ml&theme=transparent&hide_border=true&title_color=39FF88&icon_color=39FF88&text_color=C9D1D9" />
-</a>
-<a href="https://github.com/i-Yeee/MICRO-CONTROLLERS">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=i-Yeee&repo=MICRO-CONTROLLERS&theme=transparent&hide_border=true&title_color=39FF88&icon_color=39FF88&text_color=C9D1D9" />
-</a>
 
-</div>
+URDF · Robot Modelling · Kinematics Fundamentals · 3D Visualisation
 
-### Machine Learning Experiments
-Exploring machine learning through Python notebooks, including data analysis, regression and neural network experiments.
+### 🧠 Data & Software
 
-### Microcontroller Experiments
-Working with ESP32-based hardware, LED control, potentiometers and sensor experiments.
 
-### RoboTrack
-An early-stage Kotlin and Gradle application project.
+
+
+\
+
+
+HTML · CSS · GitHub · Data Analysis · Machine Learning Fundamentals
+
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## `04` — Currently Exploring
+## `03 / SELECTED WORK`
 
-- Robotics development with **ROS 2**
-- Robot description, simulation and kinematics
-- Embedded systems and intelligent control
-- Machine learning applications
-- Engineering design and 3D prototyping
-- Integration of hardware and software
+\<div align="center">
 
----
+\<a href="[https://github.com/i-Yeee/Ml](https://github.com/i-Yeee/Ml)">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=i-Yeee&repo=Ml&theme=transparent&hide_border=true&title_color=39FF88&icon_color=39FF88&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/pin/?username=i-Yeee\&repo=Ml\&theme=transparent\&hide_border=true\&title_color=39FF88\&icon_color=39FF88\&text_color=C9D1D9)" />
+\</a>
+\<a href="[https://github.com/i-Yeee/MICRO-CONTROLLERS](https://github.com/i-Yeee/MICRO-CONTROLLERS)">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=i-Yeee&repo=MICRO-CONTROLLERS&theme=transparent&hide_border=true&title_color=39FF88&icon_color=39FF88&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/pin/?username=i-Yeee\&repo=MICRO-CONTROLLERS\&theme=transparent\&hide_border=true\&title_color=39FF88\&icon_color=39FF88\&text_color=C9D1D9)" />
+\</a>
 
-## `05` — GitHub Activity
+\</div>
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=i-Yeee&show_icons=true&hide_border=true&bg_color=00000000&title_color=39FF88&icon_color=39FF88&text_color=C9D1D9&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=i-Yeee&layout=compact&hide_border=true&bg_color=00000000&title_color=39FF88&text_color=C9D1D9" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=i-Yeee&bg_color=00000000&color=39FF88&line=39FF88&point=FFFFFF&area=true&hide_border=true" width="100%" />
-</div>
+| Project                                                                    | Focus                                                    | Technologies    |
+| -------------------------------------------------------------------------- | -------------------------------------------------------- | --------------- |
+| [Machine Learning Experiments](https://github.com/i-Yeee/Ml)               | Data analysis, regression and neural network experiments | Python, Jupyter |
+| [Microcontroller Experiments](https://github.com/i-Yeee/MICRO-CONTROLLERS) | ESP32, LEDs, potentiometers and sensor experiments       | ESP32, C/C++    |
+| [RoboTrack](https://github.com/i-Yeee/RoboTrack)                           | Early-stage application project                          | Kotlin, Gradle  |
 
 ---
 
-## `06` — Beyond the Terminal
+## `04 / CURRENTLY EXPLORING`
 
-When I'm not experimenting with technology, I'm probably playing chess, exploring 3D design, gaming or finding something new to learn.
-
-I enjoy creative problem-solving just as much as engineering itself.
+- **Robotics:** ROS 2, robot descriptions, simulation and kinematics.
+- **Embedded Engineering:** Microcontroller programming and hardware integration.
+- **Machine Learning:** Neural networks and practical ML experimentation.
+- **Engineering Design:** 3D modelling, prototyping and intelligent systems.
 
 ---
 
-<div align="center">
+## `05 / BEYOND ENGINEERING`
 
-### LET'S BUILD SOMETHING INTERESTING.
+♟️ Chess · 🎨 3D Design · 💡 Creative Problem-Solving · 🔬 Exploring New Technologies
 
-Open to learning, collaboration and engineering conversations.
+I enjoy experimenting with ideas, understanding how things work and finding creative ways to solve engineering problems.
 
-[![GitHub](https://img.shields.io/badge/Explore%20my%20repositories-39FF88?style=for-the-badge&logo=github&logoColor=black)](https://github.com/i-Yeee)
+---
 
-[![Email](https://img.shields.io/badge/Get%20in%20touch-111111?style=for-the-badge&logo=gmail&logoColor=39FF88)](mailto:josephkiokoseko@gmail.com)
+## `06 / GITHUB SNAPSHOT`
+
+\<div align="center">
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=i-Yeee&show_icons=true&hide_border=true&bg_color=00000000&title_color=39FF88&icon_color=39FF88&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=i-Yeee\&show_icons=true\&hide_border=true\&bg_color=00000000\&title_color=39FF88\&icon_color=39FF88\&text_color=C9D1D9)" />
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=i-Yeee&layout=compact&hide_border=true&bg_color=00000000&title_color=39FF88&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=i-Yeee\&layout=compact\&hide_border=true\&bg_color=00000000\&title_color=39FF88\&text_color=C9D1D9)" />
+
+\</div>
+
+\<div align="center">
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=i-Yeee&bg_color=00000000&color=39FF88&line=39FF88&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=i-Yeee\&bg_color=00000000\&color=39FF88\&line=39FF88\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" />
+
+\</div>
+
+---
+
+## `07 / CONNECT WITH ME`
+
+\<div align="center">
+
+Let's connect, exchange ideas and build something interesting.
+
+\<a href="mailto\:josephkiokoseko\@gmail.com">
+&#x20; \<img src="[https://img.shields.io/badge/EMAIL-josephkiokoseko%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-josephkiokoseko%40gmail.com-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+\</a>
+
+\<a href="[https://github.com/i-Yeee](https://github.com/i-Yeee)">
+&#x20; \<img src="[https://img.shields.io/badge/GITHUB-i--Yeee-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-i--Yeee-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
+
+\<a href="[https://www.linkedin.com/in/joseph-seko](https://www.linkedin.com/in/joseph-seko)">
+&#x20; \<img src="[https://img.shields.io/badge/LINKEDIN-Joseph%20Seko-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-Joseph%20Seko-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+\</a>
+
+\<br/>
 
 **"Always learning. Always building."**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:39FF88,50:123B32,100:050505&height=110&section=footer" width="100%" />
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:39FF88,50:123B32,100:050505&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:39FF88,50:123B32,100:050505\&height=110\&section=footer)" width="100%" />
 
-</div>
+\</div>
+
+
+
+
+
+
