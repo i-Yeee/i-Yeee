@@ -1,95 +1,148 @@
-# 👋 Hi, I'm iYeee! 🚀
+<!-- HEADER -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:123B32,100:39FF88&height=220&section=header&text=iYeee&fontSize=76&fontColor=ffffff&fontAlignY=38&desc=Engineering%20Ideas%20Into%20Reality&descAlignY=60&descSize=18" width="100%" />
+</div>
 
-I'm a passionate **tech enthusiast** and **creative coder** specializing in building innovative projects across various domains. I thrive on turning ideas into reality, whether it's crafting immersive 3D worlds in **Blender**, developing intuitive mobile apps, or exploring AI with **Machine Learning**. When I'm not coding, you'll find me scoring goals in **eFootball** or battling it out in **COD Mobile**! ⚽🎮
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=iYeee&layout=compact&theme=radical)
+### MECHATRONICS ENGINEERING · EMBEDDED SYSTEMS · ROBOTICS
 
----
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=900&color=39FF88&center=true&vCenter=true&width=650&lines=Building+at+the+intersection+of+hardware+%26+software;Exploring+robotics+and+intelligent+systems;Turning+curiosity+into+engineering+projects;Always+learning.+Always+building." alt="Typing introduction" />
 
-## 🌟 About Me
+[![GitHub](https://img.shields.io/badge/GitHub-i--Yeee-111111?style=for-the-badge&logo=github&logoColor=39FF88)](https://github.com/i-Yeee)
+[![Email](https://img.shields.io/badge/Email-Contact-111111?style=for-the-badge&logo=gmail&logoColor=39FF88)](mailto:josephkiokoseko@gmail.com)
 
-- 💻 **Tech Stack**: Expert in **Python**, **Kotlin**, **Java**, **Blender**, **Unity**, **Arduino**, and **mobile app development**.
-- 🤖 **AI Enthusiast**: Proficient in **Machine Learning** frameworks, constantly pushing boundaries to create smarter systems.
-- 🎮 **Game Dev Passionate**: Designing captivating experiences using **Unity** and advanced 3D modeling in **Blender**.
-- ⚽ **Football Fan**: likes **eFootball** – always ready for a match or a debate on Messi vs. Ronaldo! 😄
-- 🔫 **Gaming Pro**: Thriving in high-stakes action on **COD Mobile**.
-- 🔧 **Hardware Innovator**: Experimenting with **microcontrollers** like Arduino to develop real-world IoT solutions.
-
-I'm always eager to collaborate, learn, and tackle new challenges in tech, gaming and other fields.
+</div>
 
 ---
 
-## 🛠️ Skills
+## `01` — About Me
 
-| Category              | Technologies/Tools                          |
-|-----------------------|---------------------------------------------|
-| **Programming**       | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) ![Kotlin](https://img.shields.io/badge/-Kotlin-0095D5?logo=kotlin&logoColor=white) ![Java](https://img.shields.io/badge/-Java-007396?logo=java&logoColor=white) |
-| **Game Development**  | ![Unity](https://img.shields.io/badge/-Unity-000000?logo=unity&logoColor=white) ![Blender](https://img.shields.io/badge/-Blender-F5792A?logo=blender&logoColor=white) |
-| **Machine Learning**  | ![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?logo=tensorflow&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/-Scikit--learn-F7931E?logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/-Pandas-150458?logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/-NumPy-013243?logo=numpy&logoColor=white) |
-| **Mobile Development**| ![Android](https://img.shields.io/badge/-Android-3DDC84?logo=android&logoColor=white) ![Kotlin](https://img.shields.io/badge/-Kotlin-0095D5?logo=kotlin&logoColor=white) ![Java](https://img.shields.io/badge/-Java-007396?logo=java&logoColor=white) |
-| **Hardware/IoT**      | ![Arduino](https://img.shields.io/badge/-Arduino-00979D?logo=arduino&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry%20Pi-A22846?logo=raspberry-pi&logoColor=white) |
+I'm **Joseph Seko**, a third-year Mechatronics Engineering student at **Dedan Kimathi University of Technology**.
 
----
+I am fascinated by the intersection of electronics, mechanical systems and software. I enjoy understanding how things work, experimenting with technology and building solutions that connect the digital and physical worlds.
 
-## 🚀 Featured Projects
+My interests span embedded systems, robotics, machine learning, software development and 3D design.
 
-Here's a curated selection of my standout projects, showcasing my skills and creativity. (Repos are private or in progress – links coming soon!)
-
-### 1. **3D Adventure Game in Unity** 🎮
-- A dynamic 3D game featuring custom models, animations, and physics-based mechanics, built with **Unity** and **Blender**.
-- Highlights: Procedural generation, multiplayer elements, and optimized performance for mobile.
-- **Tech**: Unity, C#, Blender.
-- [Repo Link](https://github.com/iYeee/3d-adventure-game) (Coming soon!)
-
-### 2. **AI Chatbot with NLP** 🤖
-- An intelligent chatbot using **Python** and **TensorFlow** for natural language understanding and response generation.
-- Integrated into a mobile app for real-time user engagement.
-- Highlights: Sentiment analysis, context-aware conversations, and API integrations.
-- **Tech**: Python, TensorFlow, Flask.
-- [Repo Link](https://github.com/iYeee/ai-chatbot) (Work in progress!)
-
-### 3. **Smart Home System with Arduino** 🔌
-- An IoT-based automation controller for managing home devices like lights and fans via a custom mobile app.
-- Features voice control and remote monitoring.
-- Highlights: Secure Bluetooth connectivity and energy-efficient design.
-- **Tech**: Arduino, Kotlin (Android app), ESP32.
-- [Repo Link](https://github.com/iYeee/smart-home-controller) (Stay tuned!)
-
+I don't just want to write code. I want to understand the systems behind it and build things that work in the real world.
 
 ---
 
-## 🎯 Goals & What's Next
+## `02` — Technical Arsenal
 
-- Advancing in **Deep Learning** with projects involving neural networks and computer vision.
-- Launching a complete mobile game on app stores using **Unity**.
-- Developing an interactive portfolio website to showcase my work dynamically.
-- Expanding expertise in **Kotlin** for seamless cross-platform apps.
-- Contributing to open-source AI and gaming, movie production communities.
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**PROGRAMMING**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+
+**EMBEDDED SYSTEMS**
+
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+**ROBOTICS & ENGINEERING**
+
+![ROS 2](https://img.shields.io/badge/ROS%202-22314E?style=flat-square&logo=ros&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
+
+Robot modelling · URDF · Kinematics fundamentals · Sensors · Actuators · Embedded control
+
+**DATA & SOFTWARE**
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+HTML · CSS · Machine learning fundamentals · Data analysis
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🎮 Fun Facts
+## `03` — Selected Projects
 
-- I once nailed a perfect free kick in **eFootball** after 50 attempts – persistence pays off! 🎯
-- Favorite **COD Mobile** map: **CrossFire** – intense sniping zone. My favorite sniper riffle is *Locus*,  What's yours?
-- Built a mini Arduino robo car that "follows a black path"
-- Coffee fuels my late-night coding sessions ☕ – black, +sugar!
+<div align="center">
+
+<a href="https://github.com/i-Yeee/Ml">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=i-Yeee&repo=Ml&theme=transparent&hide_border=true&title_color=39FF88&icon_color=39FF88&text_color=C9D1D9" />
+</a>
+<a href="https://github.com/i-Yeee/MICRO-CONTROLLERS">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=i-Yeee&repo=MICRO-CONTROLLERS&theme=transparent&hide_border=true&title_color=39FF88&icon_color=39FF88&text_color=C9D1D9" />
+</a>
+
+</div>
+
+### Machine Learning Experiments
+Exploring machine learning through Python notebooks, including data analysis, regression and neural network experiments.
+
+### Microcontroller Experiments
+Working with ESP32-based hardware, LED control, potentiometers and sensor experiments.
+
+### RoboTrack
+An early-stage Kotlin and Gradle application project.
 
 ---
 
-## 📫 Connect with Me
+## `04` — Currently Exploring
 
-Let's chat about tech, gaming, or potential collaborations!
-
-- **GitHub**: [iYeee](https://github.com/iYeee)
-- **Email**: josephkiokoseko@gmail.com
-
-Feel free to drop a message, star a repo, or challenge me to an **eFootball** duel! 😎
-
----
-
-> "Code with passion, play with purpose!" — iYeee
+- Robotics development with **ROS 2**
+- Robot description, simulation and kinematics
+- Embedded systems and intelligent control
+- Machine learning applications
+- Engineering design and 3D prototyping
+- Integration of hardware and software
 
 ---
 
-*This README is evolving alongside my projects. Star this repo and watch for updates as I continue innovating!* ✨
+## `05` — GitHub Activity
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=i-Yeee&show_icons=true&hide_border=true&bg_color=00000000&title_color=39FF88&icon_color=39FF88&text_color=C9D1D9&rank_icon=github" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=i-Yeee&layout=compact&hide_border=true&bg_color=00000000&title_color=39FF88&text_color=C9D1D9" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=i-Yeee&bg_color=00000000&color=39FF88&line=39FF88&point=FFFFFF&area=true&hide_border=true" width="100%" />
+</div>
+
+---
+
+## `06` — Beyond the Terminal
+
+When I'm not experimenting with technology, I'm probably playing chess, exploring 3D design, gaming or finding something new to learn.
+
+I enjoy creative problem-solving just as much as engineering itself.
+
+---
+
+<div align="center">
+
+### LET'S BUILD SOMETHING INTERESTING.
+
+Open to learning, collaboration and engineering conversations.
+
+[![GitHub](https://img.shields.io/badge/Explore%20my%20repositories-39FF88?style=for-the-badge&logo=github&logoColor=black)](https://github.com/i-Yeee)
+
+[![Email](https://img.shields.io/badge/Get%20in%20touch-111111?style=for-the-badge&logo=gmail&logoColor=39FF88)](mailto:josephkiokoseko@gmail.com)
+
+**"Always learning. Always building."**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:39FF88,50:123B32,100:050505&height=110&section=footer" width="100%" />
+
+</div>
