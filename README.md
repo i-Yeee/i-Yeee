@@ -22,14 +22,14 @@
 ## `01 / PROFILE`
 
 ```text
-> whoami
+> who?
 Joseph Seko  (aka iYeee)
 
-> role
+> role?
 3rd-year Mechatronics Engineering student @ Dedan Kimathi University of Technology
 
-> mission
-Turn ideas into working machines, from circuit board to code to 3D model.
+> mission?
+Turning ideas into working machines, from circuit board to code to 3D model.
 ```
 
 I live at the intersection of **mechanical engineering, electronics and software**. I love experimenting with hardware, exploring robotics and shipping practical systems.
